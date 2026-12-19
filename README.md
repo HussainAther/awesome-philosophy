@@ -317,6 +317,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 #### Classical philosophy
 
+* [Ancient Philosophy Path](https://ancientphilosophypath.com/) — free tests that place you among twenty-four ancient philosophers (Stoics, Epicureans, Cynics, Sceptics, Neoplatonists), with per-school pages, the texts to read first, and five city walks through the streets where they taught.
+
 * Marcus Aurelius "Meditations""
 
 * Plato "Symposium" "Parmenides" "Phaedrus"
