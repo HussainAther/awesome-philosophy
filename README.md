@@ -717,6 +717,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 ### Politics
 
+* [12 Axes Political Test](https://12axestest.com/) — free political values test in five languages with twelve scores instead of one line and the closest of 38 ideologies, no account.
+
 * Aristotle "Politics"
 
 * Isaiah Berlin "Two Concepts of Liberty"
