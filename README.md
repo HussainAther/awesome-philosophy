@@ -5,6 +5,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 # [Table of contents](#Table-of-contents)
 
++ [Reference works](#Reference-works)
+
 + [Ethics](#Ethics)
 
     * [Classical ethics](#Classical-ethics)
@@ -102,6 +104,10 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
     * [Law](#Ethics)
     
     * [Politics](#Politics)
+
+## Reference works
+
+* [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) - Peer-reviewed, continuously updated encyclopedia of philosophy, with in-depth entries by subject experts.
 
 ## Ethics
 
