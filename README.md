@@ -325,6 +325,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 * [Ancient Philosophy Path](https://ancientphilosophypath.com/) — free tests that place you among twenty-four ancient philosophers (Stoics, Epicureans, Cynics, Sceptics, Neoplatonists), with per-school pages, the texts to read first, and five city walks through the streets where they taught.
 
+* [daïmōnes](https://daimones.ai/) - Conversational AI for classical philosophy built around an Aristotle persona. Trained on original Ancient Greek manuscripts rather than secondary translations, it runs an LLM that reasons directly in Ancient Greek, and supports dialogue in Ancient Greek or English.
+
 * Marcus Aurelius "Meditations""
 
 * Plato "Symposium" "Parmenides" "Phaedrus"
