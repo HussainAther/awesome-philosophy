@@ -107,6 +107,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 ## Reference works
 
+* [Philo-Lib](https://philo-lib.com/en/) - Searchable primary-text archive covering 20 complete philosophical corpora (967 works, 203,800+ passages in Ancient Greek, Latin, German, French, and English) with critical-edition pagination (Stephanus, Bekker, Corpus Thomisticum, AT, Gebhardt, Kant AA, Hegel TWA/GW, Nietzsche KSA, Wittgenstein Nachlass) and MCP access.
+
 * [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) - Peer-reviewed, continuously updated encyclopedia of philosophy, with in-depth entries by subject experts.
 
 ## Ethics
