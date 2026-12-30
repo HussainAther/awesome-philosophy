@@ -485,6 +485,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 * "The Bhagavad Gita" ("The Song of God")
 
+* "The Bhagavad Gita" — [Shloko's Bhagavad Gita](https://shloko.com/gita): all 701 verses in Sanskrit and plain English, with the meaning of each word and Annie Besant's translation. Free to read.
+
 * Aksapada Gautama "Nyaya Sutras"
 
 * Isvarakrsna "Sankhya Karika"
