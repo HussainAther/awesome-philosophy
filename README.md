@@ -327,6 +327,8 @@ Contributions and criticism are welcome. (See: [Contributing](https://github.com
 
 * [Ancient Philosophy Path](https://ancientphilosophypath.com/) — free tests that place you among twenty-four ancient philosophers (Stoics, Epicureans, Cynics, Sceptics, Neoplatonists), with per-school pages, the texts to read first, and five city walks through the streets where they taught.
 
+* Lev Krivitsky "A History of Ancient Philosophy" — [free to read, CC BY 4.0](https://doi.org/10.5281/zenodo.25158824), from the early Greek thinkers through the Hellenistic schools and Roman philosophy to early Christianity.
+
 * Marcus Aurelius "Meditations""
 
 * Plato "Symposium" "Parmenides" "Phaedrus"
